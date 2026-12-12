@@ -2,8 +2,8 @@
 
 Статичний сайт (HTML/CSS/JS, без збірки) для Cloudflare Pages.
 
-- `index.html`, `styles.css`, `app.js` — сторінка і форма реєстрації
-- `config.js` — `ENDPOINT` (URL Google Apps Script web app) і дедлайн реєстрації
+- `public/` — сайт: `index.html`, `styles.css`, `app.js`, `config.js`
+- `public/config.js` — `ENDPOINT` (URL Google Apps Script web app) і дедлайн реєстрації
 - `apps-script/Code.gs` — приймач заявок, пише в Google Таблицю
 
 ## Підключення таблиці
@@ -13,5 +13,5 @@
 4. URL `/exec` вписати в `config.js` → `ENDPOINT`.
 
 ## Деплой
-Cloudflare Pages → Connect to Git → цей репозиторій, framework: None, build command порожній, output: `/`.
+Cloudflare Workers (static assets, `wrangler.jsonc`) → Connect to Git → цей репозиторій; deploy command: `npx wrangler deploy`.
 Custom domain: `vsho.aide.one`.

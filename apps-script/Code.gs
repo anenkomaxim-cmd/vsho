@@ -1,9 +1,11 @@
+/** @OnlyCurrentDoc */
+
 /**
  * Приймач заявок з лендингу вебінару ВШО → Google Таблиця.
+ * Скрипт має бути відкритий із самої таблиці: Розширення → Apps Script.
  * Розгортання: Розгорнути → Нове розгортання → Веб-застосунок,
  *   «Виконувати як»: Я, «Хто має доступ»: Усі.
  */
-var SPREADSHEET_ID = '1rtBLoub3tvLXLcbpdYeIatcQ0_WPg4TD9V6rG-WscfU';
 var SHEET_NAME = 'Реєстрації';
 var DEADLINE = new Date('2026-12-21T18:00:00+02:00');
 
@@ -58,7 +60,7 @@ function setup() {
 }
 
 function getSheet_() {
-  var ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
   var sh = ss.getSheetByName(SHEET_NAME);
   if (!sh) {
     sh = ss.getSheets()[0];

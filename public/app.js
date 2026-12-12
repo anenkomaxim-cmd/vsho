@@ -122,7 +122,20 @@
       });
   });
 
+  function trackLead(email, phone) {
+    var eventId = 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
+    try { if (window.fbq) fbq('track', 'Lead', { content_name: 'VSHO webinar 22.12' }, { eventID: eventId }); } catch (e) {}
+    try {
+      fetch('/api/lead', {
+        method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ event_id: eventId, email: email, phone: phone, url: location.href })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
   function done() {
+    trackLead(form.elements.email.value.trim(), form.elements.phone.value.trim());
     form.hidden = true;
     var s = document.getElementById('successBox');
     s.hidden = false;

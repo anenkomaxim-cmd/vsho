@@ -15,3 +15,11 @@
 ## Деплой
 Cloudflare Workers (static assets, `wrangler.jsonc`) → Connect to Git → цей репозиторій; deploy command: `npx wrangler deploy`.
 Custom domain: `vsho.aide.one`.
+
+## Cloudflare Pages (продакшн: vsho.aide.one)
+Проект `vsho-landing`, build output: `public`, функції: `functions/`.
+DNS aide.one — у NameSilo: CNAME `vsho` → `vsho-landing.pages.dev`.
+
+## Meta Pixel / Conversions API
+Pixel ID у `public/index.html`. Подія `Lead` після успішної реєстрації: браузер (`fbq`) + сервер (`functions/api/lead.js`), дедуп по `event_id`.
+Токен CAPI — лише в Cloudflare: Settings → Variables and Secrets → `FB_CAPI_TOKEN` (Secret). Опційно `FB_TEST_EVENT_CODE` для тестів.

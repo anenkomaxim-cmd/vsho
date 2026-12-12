@@ -39,7 +39,8 @@ function doPost(e) {
     lock.waitLock(20000);
     try {
       var sh = getSheet_();
-      var row = [new Date()].concat(FIELDS.map(function (f) { return clean_(p[f[0]]); }));
+      var ts = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'dd.MM.yyyy HH:mm:ss');
+      var row = [ts].concat(FIELDS.map(function (f) { return clean_(p[f[0]]); }));
       sh.appendRow(row);
     } finally {
       lock.releaseLock();
@@ -71,7 +72,6 @@ function getSheet_() {
   if (sh.getFrozenRows() !== 1) {
     sh.setFrozenRows(1);
     sh.getRange(1, 1, 1, header.length).setFontWeight('bold').setBackground('#141B3D').setFontColor('#FFFFFF');
-    sh.getRange('A:A').setNumberFormat('dd.mm.yyyy hh:mm:ss');
   }
   return sh;
 }

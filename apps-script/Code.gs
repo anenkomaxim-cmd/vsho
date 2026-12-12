@@ -3,7 +3,7 @@
  * Розгортання: Розгорнути → Нове розгортання → Веб-застосунок,
  *   «Виконувати як»: Я, «Хто має доступ»: Усі.
  */
-var SPREADSHEET_ID = '1tNdtKupnFFNGt500k6cypkOVnwhO4r8HERu9j6TeYss';
+var SPREADSHEET_ID = '1rtBLoub3tvLXLcbpdYeIatcQ0_WPg4TD9V6rG-WscfU';
 var SHEET_NAME = 'Реєстрації';
 var DEADLINE = new Date('2026-12-21T18:00:00+02:00');
 
@@ -64,9 +64,9 @@ function getSheet_() {
     sh = ss.getSheets()[0];
     sh.setName(SHEET_NAME);
   }
-  if (sh.getLastRow() === 0) {
-    var header = ['Час реєстрації'].concat(FIELDS.map(function (f) { return f[1]; }));
-    sh.appendRow(header);
+  var header = ['Час реєстрації'].concat(FIELDS.map(function (f) { return f[1]; }));
+  if (sh.getLastRow() === 0) sh.appendRow(header);
+  if (sh.getFrozenRows() !== 1) {
     sh.setFrozenRows(1);
     sh.getRange(1, 1, 1, header.length).setFontWeight('bold').setBackground('#141B3D').setFontColor('#FFFFFF');
     sh.getRange('A:A').setNumberFormat('dd.mm.yyyy hh:mm:ss');

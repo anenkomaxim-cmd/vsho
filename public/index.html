@@ -50,7 +50,7 @@ fbq('track','PageView');
       <div class="tags">
         <span class="tag tag--yellow">Вебінар</span>
         <span class="tag tag--outline">Для вчительства</span>
-        <a class="tag tag--yt" href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#FF3B30" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-4.8.5-4.8s0-3.2-.5-4.8z"/><path fill="#fff" d="M9.8 15.1 15.6 12 9.8 8.9z"/></svg>YouTube</a>
+        <span class="tag tag--yt"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#FF3B30" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-4.8.5-4.8s0-3.2-.5-4.8z"/><path fill="#fff" d="M9.8 15.1 15.6 12 9.8 8.9z"/></svg>YouTube</span>
       </div>
       <h1>Можливості ВШО:</h1>
       <p class="hero__sub">нові навчальні матеріали, корисні інструменти та навчання для педагогів</p>
@@ -71,7 +71,7 @@ fbq('track','PageView');
         <a class="btn btn--green btn--lg" href="#register">Зареєструйтеся на вебінар <span aria-hidden="true">→</span></a>
         <a class="btn btn--ghost" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B5%D0%B1%D1%96%D0%BD%D0%B0%D1%80%20%C2%AB%D0%9C%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D1%96%20%D0%92%D0%A8%D0%9E%C2%BB&dates=20261222T130000Z/20261222T143000Z&details=%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BB%D1%8F%D1%86%D1%96%D1%8F%20%D0%BD%D0%B0%20YouTube&location=YouTube">Додати в календар</a>
       </div>
-      <p class="deadline" id="deadlineNote">Реєстрація триває до <b>18:00 21 грудня</b> · Трансляція на <a href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener">YouTube-каналі ВШО</a></p>
+      <p class="deadline" id="deadlineNote">Реєстрація триває до <b>18:00 21 грудня</b></p>
     </div>
   </section>
 
@@ -123,7 +123,7 @@ fbq('track','PageView');
       <div class="ask__bubble" aria-hidden="true">💬</div>
       <div>
         <h2 class="h2 h2--left">Маєте запитання щодо використання ВШО?</h2>
-        <p>Залишайте їх у формі реєстрації або ставте під час трансляції на <a href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener">YouTube-каналі ВШО</a>. Ваші запитання та пропозиції допоможуть експерткам зосередитися на актуальних для педагогів темах і надати практичні відповіді.</p>
+        <p>Залишайте їх у формі реєстрації або ставте під час трансляції на YouTube. Ваші запитання та пропозиції допоможуть експерткам зосередитися на актуальних для педагогів темах і надати практичні відповіді.</p>
       </div>
     </div></div>
   </section>
@@ -262,8 +262,11 @@ fbq('track','PageView');
       <div class="success" id="successBox" hidden>
         <div class="success__icon" aria-hidden="true">✓</div>
         <h3>Дякуємо, вас зареєстровано!</h3>
-        <p>Чекаємо на вебінарі <b>22 грудня о 15:00</b> за київським часом на YouTube.<br>Посилання на трансляцію прийде на вашу електронну пошту <b>за годину до початку</b>.</p>
-        <a class="btn btn--ghost btn--dark" target="_blank" rel="noopener" id="gcal2">Додати в календар</a>
+        <p>Чекаємо на вебінарі <b>22 грудня о 15:00</b> за київським часом на YouTube.<br>Посилання на трансляцію прийде на вашу електронну пошту <b>за годину до початку</b>. Трансляція відбудеться на YouTube-каналі ВШО.</p>
+        <div class="success__actions">
+          <a class="btn btn--green" href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener">YouTube-канал ВШО</a>
+          <a class="btn btn--ghost btn--dark" target="_blank" rel="noopener" id="gcal2">Додати в календар</a>
+        </div>
       </div>
     </div>
   </section>
@@ -278,7 +281,6 @@ fbq('track','PageView');
       <div class="socials">
         <a href="https://www.facebook.com/eschool.net.ua" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.instagram.com/vsho.official/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.youtube.com/@ukrainian-online-school" target="_blank" rel="noopener">YouTube</a>
         <a href="https://chat.whatsapp.com/EdGkfUsigIP774FsqFkgk" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>

@@ -139,3 +139,7 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
   .btn--lg{width:100%}
   .hero__cta .btn--ghost{width:100%}
 }
+
+.opt--consent{background:transparent;padding:4px 0;font-weight:500}
+.opt--consent:hover{background:transparent}
+.opt--consent:has(input:checked){background:transparent;box-shadow:none}

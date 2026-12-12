@@ -72,7 +72,7 @@
       bad[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
     }
-    if (form.elements.consent.value !== 'підтверджую') {
+    if (!form.elements.consent.checked) {
       form.querySelector('fieldset[data-required="consent"]').classList.add('is-invalid');
       errBox.textContent = 'Для реєстрації потрібна згода на обробку персональних даних.';
       errBox.hidden = false;
